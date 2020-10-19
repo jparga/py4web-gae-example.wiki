@@ -19,12 +19,9 @@ In order to use it you just need to download the latest Windows or MacOS ZIP fil
 [this external repository](https://github.com/nicozanf/py4web-pyinstaller). Unzip it on a local folder and open a command line there. 
 Finally run
 
-``
-py4web-start set_password
-
+``py4web-start set_password
 py4web-start run apps
-
-`` :bash
+``:bash
 
 With this type of installation, remember to always use **py4web-start** instead of 'py4web' or 'py4web.py' in the following documentation.
 
