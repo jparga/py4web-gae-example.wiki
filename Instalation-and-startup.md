@@ -142,12 +142,15 @@ folder and re-install the framework again.
 
 Running py4web using any of the previous procedure should produce an output like this
 
-``██████╗ ██╗   ██╗██╗  ██╗██╗    ██╗███████╗██████╗
+``
+██████╗ ██╗   ██╗██╗  ██╗██╗    ██╗███████╗██████╗
 ██╔══██╗╚██╗ ██╔╝██║  ██║██║    ██║██╔════╝██╔══██╗
 ██████╔╝ ╚████╔╝ ███████║██║ █╗ ██║█████╗  ██████╔╝
 ██╔═══╝   ╚██╔╝  ╚════██║██║███╗██║██╔══╝  ██╔══██╗
 ██║        ██║        ██║╚███╔███╔╝███████╗██████╔╝
 ╚═╝        ╚═╝        ╚═╝ ╚══╝╚══╝ ╚══════╝╚═════╝
+
+
 Dashboard is at: http://127.0.0.1:8000/_dashboard
 [X] loaded _dashboard
 [X] loaded _default
