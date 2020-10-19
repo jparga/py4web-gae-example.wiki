@@ -21,8 +21,10 @@ Finally run
 
 ``
 py4web-start set_password
+
 py4web-start run apps
-``:bash
+
+`` :bash
 
 With this type of installation, remember to always use **py4web-start** instead of 'py4web' or 'py4web.py' in the following documentation.
 
